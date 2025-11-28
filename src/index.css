@@ -1,0 +1,14 @@
+.user-card{
+  border: 1px solid #e9b1e1;
+  border-radius: 8px;
+  padding: 16px;
+  max-width: 300px;
+  box-shadow: 0 2px 4px rgba(255, 223, 255, 0.801);
+  background-color: #f0d0eb;
+  font-family: Arial, sans-serif;
+}
+
+.user-data{
+  margin-bottom: 12px;
+  background-color: #f0adf7;
+}

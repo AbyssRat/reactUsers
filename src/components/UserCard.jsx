@@ -1,10 +1,14 @@
 const UserCard = ({name, email, picture}) => 
 {
     return (
-        <div>
+        <div className="user-card"> 
             <img src={picture.large} alt="kép" />
-            <h2>{name.title} {name.first} {name.last}</h2>
-            <p>{email}</p>
+
+            <div className="user-data">
+                <h2>{name.title} {name.first} {name.last}</h2>
+                <p>{email}</p>
+            </div>
+            
 
         </div>
         );
