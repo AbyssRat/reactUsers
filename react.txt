@@ -1,0 +1,6 @@
+AJAX 
+    HTTP Request
+    JQuery.ajax
+    fetch()
+    axios()
+    
